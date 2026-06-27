@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pawadan — Yaratıcı projeler, eğitimler, organizasyonlar ve üretken insanları aynı çatı altında buluşturan yaratıcı ekosistem.">
+  <meta name="keywords" content="Pawadan, yaratıcı ekosistem, grafik tasarım, fotoğrafçılık, video prodüksiyon, sosyal medya, eğitim programları">
+  <meta name="author" content="Pawadan">
+  <title>Pawadan — Fikirleri Gerçeğe Dönüştüren Yaratıcı Ekosistem</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Favicon placeholder -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔶</text></svg>">
+</head>
+<body style="overflow: hidden;">
+
+  <!-- ═══ Loading Screen ═══ -->
+  <div class="loader">
+    <div class="loader__text"></div>
+  </div>
+
+  <!-- ═══ Custom Cursor ═══ -->
+  <div class="cursor-follower"></div>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════ -->
+  <nav class="nav" id="navbar">
+    <div class="container">
+      <div class="nav__inner">
+        <a href="#" class="nav__logo">Pawa<span>dan</span></a>
+
+        <div class="nav__links" id="navLinks">
+          <a href="#hakkimizda" class="nav__link">Hakkımızda</a>
+          <a href="#hizmetler" class="nav__link">Hizmetler</a>
+          <a href="#projeler" class="nav__link">Projeler</a>
+          <a href="#topluluk" class="nav__link">Topluluk</a>
+          <a href="#sss" class="nav__link">S.S.S</a>
+          <a href="#iletisim" class="nav__cta">İletişime Geç</a>
+        </div>
+
+        <button class="nav__toggle" id="navToggle" aria-label="Menü">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════
+       HERO SECTION
+       ═══════════════════════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="images/hero-bg.png" alt="Pawadan Yaratıcı Ekosistem" loading="eager">
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__particles"></div>
+
+    <div class="container">
+      <div class="hero__content">
+        <div class="hero__tag reveal">
+          <span class="hero__tag-dot"></span>
+          Yaratıcı Ekosistem
+        </div>
+
+        <h1 class="hero__title reveal stagger-1">
+          Fikirleri <span class="highlight">Gerçeğe</span> Dönüştüren Yaratıcı Ekosistem
+        </h1>
+
+        <p class="hero__subtitle reveal stagger-2">
+          Pawadan; yaratıcı projeler, eğitimler, organizasyonlar ve üretken insanları aynı çatı altında buluşturur.
+        </p>
+
+        <div class="hero__actions reveal stagger-3">
+          <a href="#hizmetler" class="btn btn--primary">
+            Keşfet
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#iletisim" class="btn btn--outline-white">
+            İletişime Geç
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <span>Aşağı Kaydır</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       ABOUT / PAWADAN NEDİR?
+       ═══════════════════════════════════════ -->
+  <section class="about section" id="hakkimizda">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__text-block">
+          <div class="section-label reveal">Pawadan Nedir?</div>
+          <h2 class="heading-lg about__title reveal stagger-1">
+            Yaratıcılığın <span class="text-italic text-accent">sınırsız</span> hali.
+          </h2>
+          <p class="text-lg about__description reveal stagger-2">
+            Pawadan, yalnızca bir hizmet sağlayıcı değil; insanların üretebildiği, öğrenebildiği, birlikte çalışabildiği ve ilham alabildiği bir yaratıcı ekosistemdir. Disiplinli çalışma kültürünü yaratıcı bakış açısıyla birleştirerek sıradanın ötesinde projeler ortaya koyuyoruz.
+          </p>
+          <a href="#hizmetler" class="btn btn--outline reveal stagger-3">
+            Daha Fazla
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+
+          <div class="about__stats reveal stagger-4">
+            <div>
+              <div class="about__stat-number" data-count="150" data-suffix="+">0</div>
+              <div class="about__stat-label">Tamamlanan Proje</div>
+            </div>
+            <div>
+              <div class="about__stat-number" data-count="40" data-suffix="+">0</div>
+              <div class="about__stat-label">Mutlu Müşteri</div>
+            </div>
+            <div>
+              <div class="about__stat-number" data-count="5" data-suffix="">0</div>
+              <div class="about__stat-label">Yıllık Deneyim</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about__visual reveal-right stagger-2">
+          <div class="about__image-wrapper">
+            <img src="images/project-event.png" alt="Pawadan Ekibi">
+          </div>
+          <div class="about__float-card">
+            <div class="about__float-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div class="about__float-text">
+              Yaratıcı Çözümler<br>
+              <span style="color: var(--text-gray); font-weight: 400;">Her projede fark yaratıyoruz</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       SERVICES / HİZMETLER
+       ═══════════════════════════════════════ -->
+  <section class="services section section--gray" id="hizmetler">
+    <div class="container">
+      <div class="services__header">
+        <div class="services__header-text">
+          <div class="section-label reveal">Hizmetlerimiz</div>
+          <h2 class="heading-lg reveal stagger-1">Ne yapıyoruz?</h2>
+          <p class="text-lg reveal stagger-2" style="margin-top: 16px;">
+            Fikirden uygulamaya, her adımda yanınızdayız.
+          </p>
+        </div>
+      </div>
+
+      <div class="services__grid">
+        <!-- Card 1: Organizasyon Yönetimi -->
+        <div class="service-card reveal stagger-1">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+              <line x1="16" y1="2" x2="16" y2="6"/>
+              <line x1="8" y1="2" x2="8" y2="6"/>
+              <line x1="3" y1="10" x2="21" y2="10"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Organizasyon Yönetimi</h3>
+          <p class="service-card__text">Etkinlik planlama, koordinasyon ve yürütme süreçlerinde profesyonel destek. Her detay önceden düşünülür.</p>
+          <div class="service-card__link">
+            Detaylar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <!-- Card 2: Grafik Tasarım -->
+        <div class="service-card reveal stagger-2">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 19l7-7 3 3-7 7-3-3z"/>
+              <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/>
+              <path d="M2 2l7.586 7.586"/>
+              <circle cx="11" cy="11" r="2"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Grafik Tasarım</h3>
+          <p class="service-card__text">Markanızın kimliğini yansıtan, görsel olarak çarpıcı ve etkili tasarımlar üretiyoruz.</p>
+          <div class="service-card__link">
+            Detaylar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <!-- Card 3: Fotoğrafçılık -->
+        <div class="service-card reveal stagger-3">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+              <circle cx="12" cy="13" r="4"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Fotoğrafçılık</h3>
+          <p class="service-card__text">Anı yakalamak değil, hikaye anlatmak. Profesyonel fotoğraf çekimleriyle markanıza değer katıyoruz.</p>
+          <div class="service-card__link">
+            Detaylar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <!-- Card 4: Video Prodüksiyon -->
+        <div class="service-card reveal stagger-4">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="23 7 16 12 23 17 23 7"/>
+              <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Video Prodüksiyon</h3>
+          <p class="service-card__text">Yaratıcı konseptlerden profesyonel prodüksiyona kadar, hikayenizi güçlü görsellerle aktarıyoruz.</p>
+          <div class="service-card__link">
+            Detaylar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <!-- Card 5: Sosyal Medya -->
+        <div class="service-card reveal stagger-5">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Sosyal Medya</h3>
+          <p class="service-card__text">Stratejik içerik planlaması, yaratıcı paylaşımlar ve topluluk yönetimiyle dijital varlığınızı güçlendiriyoruz.</p>
+          <div class="service-card__link">
+            Detaylar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+
+        <!-- Card 6: Eğitim Programları -->
+        <div class="service-card reveal stagger-6">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+              <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Eğitim Programları</h3>
+          <p class="service-card__text">Tasarım, fotoğrafçılık ve dijital beceriler alanında kapsamlı eğitim programlarıyla geleceğe yatırım yapın.</p>
+          <div class="service-card__link">
+            Detaylar
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       PROJECTS / ÖNE ÇIKAN PROJELER
+       ═══════════════════════════════════════ -->
+  <section class="projects section" id="projeler">
+    <div class="container">
+      <div class="projects__header">
+        <div class="section-label reveal">Portfolyo</div>
+        <h2 class="heading-lg reveal stagger-1">Öne Çıkan Projeler</h2>
+        <p class="text-lg reveal stagger-2" style="margin-top: 12px;">
+          Her projemiz, yaratıcılığımızın ve titizliğimizin bir yansımasıdır.
+        </p>
+      </div>
+
+      <div class="projects__grid reveal-scale">
+        <div class="project-card">
+          <img class="project-card__image" src="images/project-event.png" alt="Etkinlik Organizasyonu">
+          <div class="project-card__overlay">
+            <span class="project-card__category">Organizasyon</span>
+            <h3 class="project-card__title">Yaratıcı Summit 2024</h3>
+            <p class="project-card__desc">200+ katılımcı, 15 konuşmacı ve etkileşimli atölye çalışmalarıyla düzenlenen yaratıcı zirve.</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <img class="project-card__image" src="images/project-design.png" alt="Marka Kimliği Tasarımı">
+          <div class="project-card__overlay">
+            <span class="project-card__category">Grafik Tasarım</span>
+            <h3 class="project-card__title">Marka Kimliği Yenileme</h3>
+            <p class="project-card__desc">Modern ve cesur bir marka kimliği ile dijital dönüşüm projesi.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="projects__grid projects__grid--reverse reveal-scale stagger-2">
+        <div class="project-card">
+          <img class="project-card__image" src="images/project-photo.png" alt="Fotoğraf Projesi">
+          <div class="project-card__overlay">
+            <span class="project-card__category">Fotoğrafçılık</span>
+            <h3 class="project-card__title">Ürün Fotoğraf Serisi</h3>
+            <p class="project-card__desc">E-ticaret markası için yaratıcı ürün fotoğrafçılığı ve görsel hikaye anlatımı.</p>
+          </div>
+        </div>
+        <div class="project-card">
+          <img class="project-card__image" src="images/project-video.png" alt="Video Prodüksiyon">
+          <div class="project-card__overlay">
+            <span class="project-card__category">Video Prodüksiyon</span>
+            <h3 class="project-card__title">Kurumsal Tanıtım Filmi</h3>
+            <p class="project-card__desc">Markanın hikayesini sinematik bir dille aktaran profesyonel tanıtım filmi.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       COMMUNITY / TOPLULUK
+       ═══════════════════════════════════════ -->
+  <section class="community section section--dark" id="topluluk">
+    <div class="container">
+      <div class="community__inner">
+        <div class="community__text-block">
+          <div class="section-label reveal">Topluluk</div>
+          <h2 class="heading-lg community__title reveal stagger-1">
+            Birlikte <span class="text-accent">büyüyoruz.</span>
+          </h2>
+          <p class="community__desc reveal stagger-2">
+            Pawadan topluluğu; öğrenen, üreten ve birbirini ileri taşıyan insanlardan oluşur. Speaking Club'dan atölye çalışmalarına, etkinliklerden eğitimlere kadar geniş bir ekosistemiz var.
+          </p>
+
+          <div class="community__features">
+            <div class="community__feature reveal stagger-2">
+              <div class="community__feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                  <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                  <line x1="12" y1="19" x2="12" y2="23"/>
+                  <line x1="8" y1="23" x2="16" y2="23"/>
+                </svg>
+              </div>
+              <div>
+                <div class="community__feature-title">Speaking Club</div>
+                <div class="community__feature-text">Haftalık konuşma pratiği ile kendini ifade etme becerinizi geliştirin.</div>
+              </div>
+            </div>
+
+            <div class="community__feature reveal stagger-3">
+              <div class="community__feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                  <polyline points="2 17 12 22 22 17"/>
+                  <polyline points="2 12 12 17 22 12"/>
+                </svg>
+              </div>
+              <div>
+                <div class="community__feature-title">Atölye Çalışmaları</div>
+                <div class="community__feature-text">Tasarım, fotoğraf ve video alanında uygulamalı atölye programları.</div>
+              </div>
+            </div>
+
+            <div class="community__feature reveal stagger-4">
+              <div class="community__feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <div>
+                <div class="community__feature-title">Etkinlikler & Networking</div>
+                <div class="community__feature-text">Sektör profesyonelleriyle tanışma ve iş birliği fırsatları.</div>
+              </div>
+            </div>
+
+            <div class="community__feature reveal stagger-5">
+              <div class="community__feature-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                  <path d="M6 12v5c3 3 6 3 6 3s3 0 6-3v-5"/>
+                </svg>
+              </div>
+              <div>
+                <div class="community__feature-title">Eğitim Programları</div>
+                <div class="community__feature-text">Sıfırdan ileri seviyeye yapılandırılmış öğrenme yolculukları.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="community__visual reveal-right stagger-2">
+          <div class="community__image-wrapper">
+            <img src="images/community.png" alt="Pawadan Topluluğu">
+            <div class="community__image-glow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       WHY PAWADAN / NEDEN PAWADAN?
+       ═══════════════════════════════════════ -->
+  <section class="why section" id="neden">
+    <div class="container">
+      <div class="why__header">
+        <div class="section-label reveal" style="justify-content: center;">Neden Pawadan?</div>
+        <h2 class="heading-lg reveal stagger-1">Farkımız <span class="text-accent">nerede?</span></h2>
+        <p class="text-lg reveal stagger-2" style="margin-top: 16px;">
+          Bizi diğerlerinden ayıran şey, kaliteye olan tutkumuz ve ekosistem yaklaşımımızdır.
+        </p>
+      </div>
+
+      <div class="why__grid">
+        <div class="why-card reveal stagger-1">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Disiplinli Çalışma</h3>
+          <p class="why-card__text">Her projeye titizlikle yaklaşır, süreç yönetimini profesyonelce uygularız.</p>
+        </div>
+
+        <div class="why-card reveal stagger-2">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 16v-4"/>
+              <path d="M12 8h.01"/>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Yaratıcı Bakış Açısı</h3>
+          <p class="why-card__text">Sıradanın ötesinde düşünür, her projede benzersiz çözümler üretiriz.</p>
+        </div>
+
+        <div class="why-card reveal stagger-3">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Genç & Dinamik Ekip</h3>
+          <p class="why-card__text">Enerjik ekibimizle trendleri takip eder, yenilikleri benimsemekten çekinmeyiz.</p>
+        </div>
+
+        <div class="why-card reveal stagger-4">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Kaliteli Üretim</h3>
+          <p class="why-card__text">Her çıktıda en yüksek kalite standartlarını hedefler, mükemmeli ararız.</p>
+        </div>
+
+        <div class="why-card reveal stagger-5">
+          <div class="why-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </div>
+          <h3 class="why-card__title">Güçlü Topluluk</h3>
+          <p class="why-card__text">Büyüyen topluluğumuzla birlikte öğreniyor, paylaşıyor ve ilham alıyoruz.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       TESTIMONIALS / REFERANSLAR
+       ═══════════════════════════════════════ -->
+  <section class="testimonials section section--gray" id="referanslar">
+    <div class="container">
+      <div class="testimonials__header">
+        <div class="section-label reveal" style="justify-content: center;">Referanslar</div>
+        <h2 class="heading-lg reveal stagger-1">Müşterilerimiz <span class="text-accent">ne diyor?</span></h2>
+      </div>
+
+      <div class="testimonials__grid">
+        <div class="testimonial-card reveal stagger-1">
+          <div class="testimonial-card__quote">"</div>
+          <div class="testimonial-card__stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-card__text">
+            Pawadan ekibiyle çalışmak muhteşem bir deneyimdi. Etkinliğimizi sıfırdan planlayıp kusursuz bir şekilde hayata geçirdiler. Profesyonellik ve yaratıcılık bir arada.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">AK</div>
+            <div>
+              <div class="testimonial-card__name">Ayşe Kara</div>
+              <div class="testimonial-card__role">Kurucu, KaraStudio</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal stagger-2">
+          <div class="testimonial-card__quote">"</div>
+          <div class="testimonial-card__stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-card__text">
+            Marka kimliğimizi baştan aşağı yenilediler. Sonuç beklentilerimin çok üstündeydi. Hem yaratıcı hem de son derece disiplinli bir ekip.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">MY</div>
+            <div>
+              <div class="testimonial-card__name">Mehmet Yılmaz</div>
+              <div class="testimonial-card__role">CEO, DigiFlow</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal stagger-3">
+          <div class="testimonial-card__quote">"</div>
+          <div class="testimonial-card__stars">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <p class="testimonial-card__text">
+            Speaking Club sayesinde hem İngilizce pratik yaptım hem de harika insanlarla tanıştım. Pawadan topluluğunun bir parçası olmak beni geliştiriyor.
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">ZD</div>
+            <div>
+              <div class="testimonial-card__name">Zeynep Demir</div>
+              <div class="testimonial-card__role">Üniversite Öğrencisi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FAQ / SIK SORULAN SORULAR
+       ═══════════════════════════════════════ -->
+  <section class="faq section" id="sss">
+    <div class="container">
+      <div class="faq__inner">
+        <div class="faq__text-block">
+          <div class="section-label reveal">S.S.S</div>
+          <h2 class="heading-lg faq__title reveal stagger-1">Sık Sorulan <span class="text-accent">Sorular</span></h2>
+          <p class="text-lg faq__desc reveal stagger-2">
+            Merak ettiğiniz her şeyin cevabı burada. Bulamadıysanız bize ulaşın.
+          </p>
+          <a href="#iletisim" class="btn btn--primary reveal stagger-3">
+            Bize Ulaşın
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="faq__items">
+          <div class="faq-item reveal stagger-1">
+            <button class="faq-item__question" id="faq-q-1">
+              Pawadan hangi hizmetleri sunuyor?
+              <span class="faq-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner">
+                Pawadan; organizasyon yönetimi, grafik tasarım, fotoğrafçılık, video prodüksiyon, sosyal medya yönetimi ve eğitim programları gibi geniş bir yelpazede hizmet sunmaktadır. Her hizmeti müşterinin ihtiyaçlarına özel olarak şekillendiriyoruz.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal stagger-2">
+            <button class="faq-item__question" id="faq-q-2">
+              Speaking Club'a nasıl katılabilirim?
+              <span class="faq-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner">
+                Speaking Club'ımız haftalık olarak düzenlenmektedir. Sosyal medya hesaplarımızdan veya web sitemiz üzerinden kayıt olabilir, topluluk etkinliklerimize katılabilirsiniz. Tüm seviyelerdeki katılımcılara açıktır.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal stagger-3">
+            <button class="faq-item__question" id="faq-q-3">
+              Projeler için fiyatlandırma nasıl yapılıyor?
+              <span class="faq-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner">
+                Her proje benzersizdir ve fiyatlandırma projenin kapsamına, süresine ve gereksinimlerine göre belirlenir. Ücretsiz ön görüşme ile projenizi değerlendirir, size özel bir teklif hazırlarız.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal stagger-4">
+            <button class="faq-item__question" id="faq-q-4">
+              Pawadan ekibi kaç kişiden oluşuyor?
+              <span class="faq-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner">
+                Çekirdek ekibimiz farklı disiplinlerden gelen genç ve dinamik profesyonellerden oluşmaktadır. Ayrıca projenin gereksinimlerine göre uzman freelancer ağımızla çalışırız.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item reveal stagger-5">
+            <button class="faq-item__question" id="faq-q-5">
+              Eğitim programlarınız ne kadar sürüyor?
+              <span class="faq-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+              </span>
+            </button>
+            <div class="faq-item__answer">
+              <div class="faq-item__answer-inner">
+                Eğitim programlarımız konuya göre 2 haftalık yoğun eğitimlerden 3 aylık kapsamlı programlara kadar değişmektedir. Her program, pratik uygulamalar ve proje bazlı öğrenme üzerine kurgulanmıştır.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CTA / CALL TO ACTION
+       ═══════════════════════════════════════ -->
+  <section class="cta section section--dark" id="iletisim">
+    <div class="cta__glow"></div>
+    <div class="container">
+      <div class="cta__content">
+        <div class="section-label reveal" style="justify-content: center; color: var(--orange);">Hazır mısınız?</div>
+        <h2 class="heading-lg cta__title reveal stagger-1">
+          Bir sonraki büyük fikrinizi<br><span class="text-accent">birlikte</span> hayata geçirelim.
+        </h2>
+        <p class="cta__text reveal stagger-2">
+          Projenizi konuşmak, sorularınızı yanıtlamak ve birlikte yaratmaya başlamak için bize ulaşın.
+        </p>
+        <div class="cta__actions reveal stagger-3">
+          <a href="mailto:hello@pawadan.com" class="btn btn--primary">
+            İletişime Geç
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#projeler" class="btn btn--outline-white">
+            Projelerimizi İncele
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <a href="#" class="nav__logo" style="color: var(--white);">Pawa<span>dan</span></a>
+          <p class="footer__brand-desc">
+            Yaratıcı projeler, eğitimler, organizasyonlar ve üretken insanları aynı çatı altında buluşturan yaratıcı ekosistem.
+          </p>
+          <div class="footer__socials">
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect x="2" y="9" width="4" height="12"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Twitter/X">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4l11.733 16h4.267l-11.733 -16z"/>
+                <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Hizmetler</h4>
+          <a href="#hizmetler" class="footer__col-link">Organizasyon</a>
+          <a href="#hizmetler" class="footer__col-link">Grafik Tasarım</a>
+          <a href="#hizmetler" class="footer__col-link">Fotoğrafçılık</a>
+          <a href="#hizmetler" class="footer__col-link">Video Prodüksiyon</a>
+          <a href="#hizmetler" class="footer__col-link">Sosyal Medya</a>
+          <a href="#hizmetler" class="footer__col-link">Eğitim</a>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Topluluk</h4>
+          <a href="#topluluk" class="footer__col-link">Speaking Club</a>
+          <a href="#topluluk" class="footer__col-link">Atölyeler</a>
+          <a href="#topluluk" class="footer__col-link">Etkinlikler</a>
+          <a href="#topluluk" class="footer__col-link">Blog</a>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">İletişim</h4>
+          <a href="mailto:hello@pawadan.com" class="footer__col-link">hello@pawadan.com</a>
+          <a href="tel:+905001234567" class="footer__col-link">+90 500 123 45 67</a>
+          <a href="#" class="footer__col-link">İstanbul, Türkiye</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">© 2024 Pawadan. Tüm hakları saklıdır.</p>
+        <div class="footer__bottom-links">
+          <a href="#" class="footer__bottom-link">Gizlilik Politikası</a>
+          <a href="#" class="footer__bottom-link">Kullanım Koşulları</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
